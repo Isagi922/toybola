@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ToyStore</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+<style> * { font-family: 'Nunito', sans-serif; } </style>
+</head>
+<body class="bg-white text-gray-800">
+
+<!-- NAVBAR -->
+<nav class="sticky top-0 z-50 bg-white border-b border-gray-100 px-10 flex items-center justify-between h-14">
+  <span class="text-xl font-black text-yellow-400">🧸 ToyStore</span>
+  <ul class="hidden md:flex gap-6 list-none">
+    <li><a href="#" class="text-sm font-bold text-gray-500 hover:text-yellow-400 no-underline">Home</a></li>
+    <li><a href="#" class="text-sm font-bold text-gray-500 hover:text-yellow-400 no-underline">Shop</a></li>
+    <li><a href="#" class="text-sm font-bold text-gray-500 hover:text-yellow-400 no-underline">Blog</a></li>
+    <li><a href="#" class="text-sm font-bold text-gray-500 hover:text-yellow-400 no-underline">About</a></li>
+  </ul>
+  <div class="flex items-center gap-3">
+    <button class="text-lg bg-transparent border-0 cursor-pointer">🔍</button>
+    <button class="text-lg bg-transparent border-0 cursor-pointer">❤️</button>
+    <button class="text-lg bg-transparent border-0 cursor-pointer relative" id="cart-btn">
+      🛒<span id="badge" class="absolute -top-1 -right-2 bg-red-500 text-white text-xs font-black w-4 h-4 rounded-full flex items-center justify-center">0</span>
+    </button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="bg-gradient-to-br from-amber-100 to-orange-50 px-10 py-14 flex items-center justify-between gap-8">
+  <div>
+    <p class="text-xs font-black text-yellow-500 uppercase tracking-widest mb-2">Free Ecommerce</p>
+    <h1 class="text-5xl font-black leading-tight mb-3">Template for<br>Webflow</h1>
+    <p class="text-gray-500 text-sm mb-6">Best toys for your little ones — safe & fun!</p>
+    <div class="flex gap-3">
+      <button class="bg-yellow-400 text-white font-black text-sm px-6 py-3 rounded-xl border-0 cursor-pointer hover:bg-yellow-500">Shop Now</button>
+      <button class="bg-transparent border-2 border-gray-200 text-gray-600 font-bold text-sm px-6 py-3 rounded-xl cursor-pointer">Learn More</button>
+    </div>
+  </div>
+  <div class="text-9xl select-none">🧸</div>
+</section>
+
+<!-- 2 PROMO CARDS -->
+<section class="px-10 py-7 grid grid-cols-2 gap-5">
+  <div class="bg-yellow-400 rounded-2xl p-8 flex items-center justify-between">
+    <div>
+      <p class="text-xs font-black text-yellow-800 uppercase tracking-widest mb-2">Special Offer</p>
+      <h2 class="text-3xl font-black text-gray-900 leading-tight mb-2">Stuffed<br>Animals</h2>
+      <p class="text-yellow-800 text-sm mb-4">From <strong class="text-gray-900 text-base">$12.99</strong></p>
+      <button class="bg-gray-900 text-white font-black text-sm px-5 py-2 rounded-xl border-0 cursor-pointer">Shop Now</button>
+    </div>
+    <span class="text-8xl select-none">🐻</span>
+  </div>
+  <div class="bg-rose-500 rounded-2xl p-8 flex items-center justify-between">
+    <div>
+      <p class="text-xs font-black text-rose-200 uppercase tracking-widest mb-2">New Arrivals</p>
+      <h2 class="text-3xl font-black text-white leading-tight mb-2">Action<br>Figures</h2>
+      <p class="text-rose-200 text-sm mb-4">From <strong class="text-white text-base">$9.99</strong></p>
+      <button class="bg-white text-rose-500 font-black text-sm px-5 py-2 rounded-xl border-0 cursor-pointer">Shop Now</button>
+    </div>
+    <span class="text-8xl select-none">🦸</span>
+  </div>
+</section>
+
+<!-- STUFFED ANIMALS -->
+<section class="px-10 py-6 max-w-screen-xl mx-auto">
+  <div class="flex items-center justify-between mb-4">
+    <h3 class="text-lg font-black">Stuffed Animals</h3>
+    <a href="#" class="text-sm font-bold text-yellow-400 no-underline">See All →</a>
+  </div>
+  <div class="grid grid-cols-4 gap-4" id="g1"></div>
+</section>
+
+<!-- WOODEN TOYS -->
+<section class="px-10 py-6 max-w-screen-xl mx-auto">
+  <div class="flex items-center justify-between mb-4">
+    <h3 class="text-lg font-black">Wooden Toys</h3>
+    <a href="#" class="text-sm font-bold text-yellow-400 no-underline">See All →</a>
+  </div>
+  <div class="grid grid-cols-4 gap-4" id="g2"></div>
+</section>
+
+<!-- BIG BROWN BANNER -->
+<section class="mx-10 my-6 rounded-2xl bg-gradient-to-r from-yellow-900 to-yellow-700 flex items-center px-14 py-10 gap-10">
+  <span class="text-9xl select-none">🐻</span>
+  <div>
+    <p class="text-xs font-black text-yellow-300 uppercase tracking-widest mb-2">Limited Time</p>
+    <h2 class="text-3xl font-black text-white leading-tight mb-2">Special Collection<br>Ecommerce Template</h2>
+    <p class="text-yellow-300 text-sm mb-5">Discover our premium teddy bears</p>
+    <button class="bg-yellow-400 text-white font-black text-sm px-6 py-3 rounded-xl border-0 cursor-pointer">Explore Now</button>
+  </div>
+</section>
+
+<!-- HEROES BANNER -->
+<section class="bg-slate-900 flex items-center justify-between px-14 py-12 gap-10">
+  <div>
+    <p class="text-xs font-black text-yellow-400 uppercase tracking-widest mb-2">New Collection</p>
+    <h2 class="text-3xl font-black text-white leading-tight mb-2">Special Collection<br>Ecommerce Template</h2>
+    <p class="text-gray-400 text-sm mb-5">Action figures for adventurous kids</p>
+    <button class="bg-yellow-400 text-gray-900 font-black text-sm px-6 py-3 rounded-xl border-0 cursor-pointer">Shop Heroes</button>
+  </div>
+  <span class="text-9xl select-none">🦸‍♂️</span>
+</section>
+
+<!-- NEW ARRIVALS -->
+<section class="px-10 py-6 max-w-screen-xl mx-auto">
+  <div class="flex items-center justify-between mb-4">
+    <h3 class="text-lg font-black">New Arrivals</h3>
+    <a href="#" class="text-sm font-bold text-yellow-400 no-underline">See All →</a>
+  </div>
+  <div class="grid grid-cols-4 gap-4" id="g3"></div>
+</section>
+
+<!-- GREEN SUBSCRIBE BANNER -->
+<section class="bg-lime-500 px-10 py-10 flex items-center justify-between gap-6 flex-wrap">
+  <div>
+    <h2 class="text-2xl font-black text-white">Subscribe & Save 15%</h2>
+    <p class="text-lime-100 text-sm mt-1">Join our newsletter for the best deals</p>
+  </div>
+  <div class="flex gap-2">
+    <input type="email" placeholder="Your email address" class="px-4 py-3 rounded-xl text-sm border-0 outline-none w-60 font-semibold">
+    <button class="bg-gray-900 text-white font-black text-sm px-5 py-3 rounded-xl border-0 cursor-pointer">Subscribe</button>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-gray-900 px-10 pt-10 pb-5">
+  <div class="grid grid-cols-4 gap-10 mb-8">
+    <div>
+      <div class="text-lg font-black text-yellow-400 mb-2">🧸 ToyStore</div>
+      <p class="text-gray-400 text-xs leading-relaxed">Best toys for kids. Safe, fun, and affordable.</p>
+    </div>
+    <div>
+      <p class="text-sm font-black text-white mb-3">Shop</p>
+      <ul class="list-none space-y-2"><li><a href="#" class="text-gray-400 text-xs no-underline hover:text-yellow-400">Stuffed Animals</a></li><li><a href="#" class="text-gray-400 text-xs no-underline hover:text-yellow-400">Wooden Toys</a></li><li><a href="#" class="text-gray-400 text-xs no-underline hover:text-yellow-400">Action Figures</a></li></ul>
+    </div>
+    <div>
+      <p class="text-sm font-black text-white mb-3">Help</p>
+      <ul class="list-none space-y-2"><li><a href="#" class="text-gray-400 text-xs no-underline hover:text-yellow-400">FAQ</a></li><li><a href="#" class="text-gray-400 text-xs no-underline hover:text-yellow-400">Shipping</a></li><li><a href="#" class="text-gray-400 text-xs no-underline hover:text-yellow-400">Returns</a></li></ul>
+    </div>
+    <div>
+      <p class="text-sm font-black text-white mb-3">Contact</p>
+      <p class="text-gray-400 text-xs mb-1">📞 +1 800 123 4567</p>
+      <p class="text-gray-400 text-xs">📧 hello@toystore.com</p>
+    </div>
+  </div>
+  <p class="text-center text-gray-600 text-xs border-t border-gray-800 pt-5">© 2024 ToyStore. All rights reserved.</p>
+</footer>
+
+<script src="app (1).js"></script>
+</body>
+</html>
